@@ -2,24 +2,27 @@
 
 This page explains how to install and create plugins for BDND.
 
-## Install
+# Download api
+You can dowload the latest full api in [github](https://github.com/felixgamer27/Better-Dont-Disturb/blob/main/api/versions/4.0.1/-Bdnd-_Better_don't_disturb_full_API_4.0.1.macro.txt) or [macrodroid store](https://www.macrodroidlink.com/macrostore?id=29536) or see the [versions folder](https://github.com/felixgamer27/Better-Dont-Disturb/tree/main/api/versions)
+
+# Install
 
 Installation depends on the developer.
 My plugins are available in the [plugins folder], but other developers may use different locations.
 
-## Create
+# Create
 
 To create a plugin:
 
 1. Create a new macro in MacroDroid
 2. Call the BDND API using action blocks
 
-## Action Blocks
+# Action Blocks
 
 There are currently 14 action blocks.
 Most of them require one or no variables.
 
-## Silent Variable
+# Silent Variable
 
 Some action blocks use the `silent` variable to control vibration, scenes, and toasts.
 
