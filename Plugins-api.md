@@ -3,7 +3,7 @@
 This page explains how to install and create plugins for BDND.
 
 # Download api
-You can dowload the latest full api in [github](https://github.com/felixgamer27/Better-Dont-Disturb/blob/main/api/versions/4.1/-Bdnd-_Better_don't_disturb_full_API_4.1.macro) or [macrodroid store (temporary out)](https://www.macrodroidlink.com/macrostore?id=29536) or see the [versions folder](https://github.com/felixgamer27/Better-Dont-Disturb/tree/main/api/versions)
+You can dowload the latest full api in [github](https://github.com/felixgamer27/Better-Dont-Disturb/blob/main/api/versions/4.1.0a/-Bdnd-_Better_don't_disturb_full_API_4.1.0a.macro) or [macrodroid store (temporary out)](https://www.macrodroidlink.com/macrostore?id=29536) or see the [versions folder](https://github.com/felixgamer27/Better-Dont-Disturb/tree/main/api/versions)
 
 # Install
 
