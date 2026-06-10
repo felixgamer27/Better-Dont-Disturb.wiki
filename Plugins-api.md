@@ -8,7 +8,7 @@ You can dowload the latest full api in [github](https://github.com/felixgamer27/
 # Install
 
 Installation depends on the developer.
-My plugins are available in the [plugins folder], but other developers may use different locations.
+My plugins are available in the [plugins folder](https://github.com/felixgamer27/Better-Dont-Disturb/tree/main/plugins), but other developers may use different locations.
 
 # Create
 
