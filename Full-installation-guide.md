@@ -33,4 +33,4 @@ The setup is fully automated, you just:
 After this an automated touch macro will add the qs tile and guide you, please don't touch your screen until you see the "you can touch your screen now" message
 
 # Settings
-BNDN is installed, the qs tile added
+BNDN is installed, the qs tile added, is now time to make it yours. For more information on settings, you can check the Settings page
