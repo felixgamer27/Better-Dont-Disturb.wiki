@@ -3,7 +3,7 @@ This page covers everything about settings in BDND, from volume to profiles and 
 The settings menu is divided into 5 sections: Mode, Vol(ume), Prof(iles), Auto(activation/deactivation), and Adv(anced)
 
 # Mode
-<img width="360" height="1033" alt="Screenshot_20260710_201416_MacroDroid" src="https://github.com/user-attachments/assets/5b67999a-ec70-4bc5-b42a-6f85c691f1c1" />
+<img width="720" height="2065" alt="Screenshot_20260710_205349_MacroDroid" src="https://github.com/user-attachments/assets/7b53eddc-9efc-48e2-be05-e4330e3a6e13" />
 
 ## Language
 The languange for the macro:
