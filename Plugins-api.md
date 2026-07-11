@@ -172,6 +172,6 @@ Checks for updates.
 
 **Parameters:**
 
-* `showUI` (boolean, optional) – shows update UI
+* `silent` (boolean, optional) – If set to true, the update UI will appear, if set to false, only a notification will be shown
 
 ---
