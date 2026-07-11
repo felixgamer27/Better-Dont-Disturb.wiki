@@ -3,7 +3,7 @@ Here you will have the full installation guide for the macro (it will last only 
 The setup is optional but recomended, since the custom qs tile gives you quick acces to settings and information (like state and profile).
 
 # MacroDroid
-For this macro, you need to download MacroDroid, you can download it from [Google Play Store](play.google.com/store/apps/details?id=com.arlosoft.macrodroid)
+For this macro, you need to download MacroDroid, you can download it from [Google Play Store](https://play.google.com/store/apps/details?id=com.arlosoft.macrodroid)
 
 # Download
 If you haven't downloaded the macro yet, you can enter the [versions folder](https://github.com/felixgamer27/Better-Dont-Disturb/tree/main/versions) or just download the latest version on [github](https://github.com/felixgamer27/Better-Dont-Disturb/blob/main/versions/4.x/4.1.0a/-Bdnd-_Better_don't_disturb_4.1.0a_-_Bdnd_api.macro) or [macrodroid store](https://www.macrodroidlink.com/macrostore?id=29664).
