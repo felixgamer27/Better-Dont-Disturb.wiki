@@ -30,7 +30,8 @@ Some action blocks use the `silent` variable to control vibration, scenes, and t
 * `silent = false` → show feedback (vibration, scenes, toasts)
 
 ---
-## List
+# List
+Here is a list of all plugins (in the latest stable version)
 
 ### enable
 
