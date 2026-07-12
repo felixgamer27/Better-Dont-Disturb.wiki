@@ -11,6 +11,11 @@ You can also install the macro using BMM in the Macrodroid Terminal by running t
 
     bmm install bdnd
 
+or
+
+    bmm -s bdnd
+
+
 # Setup
 The setup is fully automated, you just: 
 1. Open macrodroid (image 1)
